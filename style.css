@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== HEADER ===== */
+
+.header {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    background: linear-gradient(90deg, #c5a3e9, #1b8fa3,#c5a3e9);
+    color: rgb(238, 197, 197);
+}
+
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-left img {
+    height: 95px;          /* PERFECT for your 90px header */
+    width: auto;           /* maintain aspect ratio */
+    object-fit: contain;
+}
+.header-center {
+    flex: 1;
+    text-align: center;
+    font-family: 'Playfair Display', cursive;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+.header-center {
+    font-size: 30px;
+}
+
+.header-right a {
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+}
+
+.header-right a::after {
+    content: '';
+    width: 0;
+    height: 2px;
+    background: white;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.header-right a:hover::after {
+    width: 100%;
+}
+
+
+
+/* ===== CAROUSEL ===== */
+.carousel {
+    height: 350px;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.fade {
+    animation: fade 3.5s;
+}
+
+@keyframes fade {
+    from { opacity: 0.4 }
+    to { opacity: 1 }
+}
+
+/* ===== ABOUT ===== */
+.about {
+    height: 340px;
+    background: 
+                url('imagebg.jpeg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(8, 2, 2);
+}
+
+.about-content {
+    max-width: 750px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.about p {
+    font-size: 22px;   /* Bigger text */
+}
+/* ===== SERVICES ===== */
+.services {
+    background: linear-gradient(#c5a3e9, #1b8fa3,#c5a3e9);
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.card {
+    width: 230px;
+    padding: 35px;
+    background: #f3dede;
+    border-radius: 18px;
+    font-size: 18px;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: rgb(175, 144, 171);
+    transform: translateY(-12px) scale(1.03);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1b1b2f;
+    color: white;
+    padding: 40px 20px 20px;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-family: 'Playfair Display', cursive;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .header-center {
+        font-size: 24px;
+    }
+
+    .header-right a {
+        margin-left: 12px;
+        font-size: 14px;
+    }
+
+    .carousel, .slide img {
+        height: 220px;
+    }
+
+    .about {
+        height: auto;
+        padding: 50px 20px;
+    }
+}
